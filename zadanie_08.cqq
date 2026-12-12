@@ -1,0 +1,9 @@
+// https://www.codewars.com/kata/5388f0e00b24c5635e000fc6/train/cpp
+
+#include <vector>
+#include <algorithm>
+using namespace std;
+
+void swapValues(vector<int>& arr) {
+    swap(arr[0], arr[1]);
+}
